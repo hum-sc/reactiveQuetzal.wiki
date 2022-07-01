@@ -12,3 +12,4 @@ Los componentes son cada pedacito de la interfaz, si se muestra o hace ruido es 
 ### BackWheel
 ### Motor
 # Map
+La base de este componente es mapbox,
